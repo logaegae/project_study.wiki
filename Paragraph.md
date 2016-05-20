@@ -1,4 +1,4 @@
 * Element 
 `<p>   </p>`
 
-* [[Paragraph Example]]
+* [[Paragraph example]]
