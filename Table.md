@@ -1,6 +1,5 @@
 * Element 
 ```
-
    <table >
         <thead>
            <th>
@@ -8,7 +7,6 @@
         <tfood>
           <tr>
           <td>
-
 ```
 
 * [[Table example]]
