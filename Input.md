@@ -1,7 +1,7 @@
 
 * Element : `<input />`
 * Type
-
+```
 	   text 
 
            password
@@ -17,7 +17,7 @@
            reset
 
            file
-
+```
 
 * [[Input example]]
 
