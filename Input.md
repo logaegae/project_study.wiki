@@ -2,7 +2,7 @@
 * Element : `<input />`
 * Type
 ```
-	   text 
+           text 
 
            password
 
