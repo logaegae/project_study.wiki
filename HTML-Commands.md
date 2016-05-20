@@ -1,23 +1,4 @@
-# Input
-
-* Element : `<input />`
-* Type
-	   text 
-
-           password
-
-           radio
-
-           checkbox
-
-           button
-
-           submit
-
-           reset
-
-           file
+# [[Input]]
 
 
-* [[Input example]]
-
+# [[Table]]
