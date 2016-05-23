@@ -32,7 +32,7 @@
 
     <textarea name="" rows="8" cols="40"></textarea><br/>
 
-    <img src="../images/1.jpg" alt="열기구가 떠 있는 사진" />
+    <img src="../images/1.jpg" alt="열기구가 떠 있는 사진" width="587" height="640"/>
     <!--내용이 없더라도 alt는 필수, 리딩기가 읽으므로 상세하게 묘사-->
 </body>
 </html>
