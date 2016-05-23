@@ -1,6 +1,9 @@
 # Inline elements
-```
+
 An inline element does not start on a new line and only takes up as much width as necessary.
+
+
+```
 * <b> Defines bold text
 * <u> Defines underlined text
 * <q> Defines a short quotation 
