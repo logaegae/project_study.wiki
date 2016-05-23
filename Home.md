@@ -14,4 +14,4 @@
 
 * [[Concept]]
 
-* [[Commands]]
+* [[GIT Commands]]
