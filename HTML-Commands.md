@@ -8,7 +8,7 @@
 
 # [[Image]]
 
-# [[Inline elements]]
+# [[Formatting]]
 
 # [[Input]]
 
