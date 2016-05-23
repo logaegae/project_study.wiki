@@ -18,9 +18,9 @@
 ### Terms
 
 
-  1. [[tag]] : `<  >`
+  1. [[Tag]] : `<  >`
 
-  2. element : an individual component of an HTML document or web page
+  2. [[Element]] : an individual component of an HTML document or web page
 
 
 ***
