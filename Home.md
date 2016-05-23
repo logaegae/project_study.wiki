@@ -12,6 +12,6 @@
 
 ## GIT
 
-* [[Concept]]
+* [[GIT Concept]]
 
 * [[GIT Commands]]
