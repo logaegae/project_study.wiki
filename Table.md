@@ -1,4 +1,7 @@
-* Element 
+* <table> tag
+
+* elements
+
 ```
    <table > </table>
         <thead> </thead>
