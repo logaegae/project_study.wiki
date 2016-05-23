@@ -1,0 +1,39 @@
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+<body>
+
+
+    <span>span</span><br/>
+    <b>b</b><br/>
+    <u>u</u><br/>
+    <q>q</q><br/>
+    <i>i</i><br/>
+    <sup>sup</sup><br/>
+    <sub>sub</sub><br/>
+    <strong>strong</strong><br/> <!--리팅기가 강조해서 읽음-->
+    <ins>ins</ins><br/> <!--추가표시-->
+    <del>del</del><br/> <!--삭제표시-->
+    <em>em</em><br/> <!--이탤릭 강조 리딩기가 하이톤으로 읽음-->
+    <img src="" alt="" />
+    <button type="submit" name="button">버튼</button><br/>
+
+    <select class="" name="">
+        <option value="">서울</option>
+        <option value="">서울</option>
+        <option value="">서울</option>
+        <option value="">서울</option>
+        <option value="">서울</option>
+    </select><br/>
+
+    <textarea name="" rows="8" cols="40"></textarea><br/>
+
+    <img src="../images/1.jpg" alt="열기구가 떠 있는 사진" />
+    <!--내용이 없더라도 alt는 필수, 리딩기가 읽으므로 상세하게 묘사-->
+</body>
+</html>
+```
