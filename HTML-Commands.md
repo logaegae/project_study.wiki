@@ -1,4 +1,4 @@
-# [[anchor]]
+# [[Anchor]]
 
 # [[Paragraph]]
 
