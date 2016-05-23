@@ -1,5 +1,7 @@
 # Anchor
 
-Defines a hyperlink. `<a>` tag also can include `<img>` tag.
+* <a>tag : Defines a hyperlink. 
 
-[[Anchor example]]
+* <a>tag also can include `<img>` tag.
+
+* [[Anchor example]]
