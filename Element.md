@@ -12,23 +12,3 @@ A block-level element always starts on a new line and takes up the full width av
 * <p>
 * <form>
 ```
-# Inline elements
-
-An inline element does not start on a new line and only takes up as much width as necessary.
-```
-
-* <b>
-* <u>
-* <q>
-* <i>
-* <strong>
-* <sub>
-* <sup>
-* <ins>
-* <del>
-* <em>
-* <button>
-* <select>
-* <textarea>
-```
-[[Inline Example]]
