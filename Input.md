@@ -2,21 +2,15 @@
 * Element : `<input />`
 * Type
 ```
-           text 
-
-           password
-
-           radio
-
-           checkbox
-
-           button
-
-           submit
-
-           reset
-
-           file
+<input type = "??? " />
+               text 
+               password
+               radio
+               checkbox
+               button
+               submit
+               reset
+               file
 ```
 
 * [[Input example]]
