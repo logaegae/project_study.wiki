@@ -1,6 +1,6 @@
-* <table> tag
+* `<table>` tag
 
-* elements
+* Elements
 
 ```
    <table > </table>
