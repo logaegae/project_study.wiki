@@ -2,7 +2,7 @@
 
 # [[list]]
 
-# [[Inline elements]
+# [[Inline elements]]
 
 # [[Input]]
 
