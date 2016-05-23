@@ -1,5 +1,6 @@
 # Image 
-Defines an image 
 
-[[Image example]]
+* <img>tag : Defines an image 
+
+* [[Image example]]
   
