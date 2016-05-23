@@ -4,6 +4,8 @@
 
 # [[list]]
 
+# [[Image]]
+
 # [[Inline elements]]
 
 # [[Input]]
