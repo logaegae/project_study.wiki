@@ -2,15 +2,18 @@
 
 # [[Attribute]]
 
-# [[Paragraph]]
-
-# [[list]]
+# [[Formatting]]
 
 # [[Image]]
 
-# [[Formatting]]
-
 # [[Input]]
 
+# [[list]]
+
+# [[Paragraph]]
+
+# [[Style]]
+
 # [[Table]]
+
 
