@@ -31,3 +31,4 @@ An inline element does not start on a new line and only takes up as much width a
 * <select>
 * <textarea>
 ```
+[[Inline Example]]
