@@ -1,7 +1,9 @@
 # Attribute
 
 * Attributes provide additional information about an element
+
 * Attributes are always specified in the start tag
+
 * Attributes come in name/value pairs like: name="value"
 
 * list
