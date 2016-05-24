@@ -18,14 +18,16 @@
         </body>
 
 3. External CSS - using one or more external CSS files
+
+    ex> <link rel="stylesheet" href="external.css">
+        rel="불러올 언어"
 ```
 
-    ex> <link rel="stylesheet" href="[[external.css]]">
-
+[[External.css Example]]
 
 # Fonts
 ```
- *  Color
+  * Color
     ex> color: blue;
 
   * Font-size
