@@ -34,17 +34,15 @@
     ex> font-size: 300%;
 ```
 # Box
-```
-  * border:   defines visible element border line
+
+  * Border:   defines visible element border line
     ex> border: 1px solid black;
 
-  * padding:  defines space inside the border
-    ex> padding: 10px;
+  * [[Padding]]:  defines space inside the border
 
-  * margin:   defines space outside the border
-    ex> margin: 30px;
 
-```
+  * [[Margin]]:   defines space outside the border
+ 
 # Id & Class Attribute
 
 *    Use id to address a single element. Use class to address groups of elements
