@@ -4,7 +4,7 @@
 
 * [[What is HTML]]
 
-* [[HTML editor]]
+* [[HTML Editor]]
 
 * [[HTML Commands]]
 
