@@ -12,10 +12,12 @@
             border: 1px #F00 solid;
             padding: 0 50px;
             /*padding 방향을 지정하지 않으면 top부터 시계방향으로 설정됨*/
-            /*padding-top
+            /*종류
+              padding-top
               padding-left
               padding-right
-              padding-bottom*/
+              padding-bottom
+            */
         }
 
     </style>
