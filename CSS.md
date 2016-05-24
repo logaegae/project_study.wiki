@@ -3,32 +3,46 @@
 * CSS stands for Cascading Style Sheets
 
 # Styling can be added to HTML elements in 3 ways:
+```
+1. Inline CSS   - using a style attribute in HTML elements
 
-* [[Inline CSS]]   - using a style attribute in HTML elements
-* [[Internal CSS]] - using a `<style>` element in the HTML <head> section
-* [[External CSS]] - using one or more external CSS files
+    ex> <div style="border:1px red solid; width:100px; htight:100px;"> text </div>
+
+2. Internal CSS - using a `<style>` element in the HTML `<head>` section 
+
+    ex> <head>
+        .green {background-color:green;}
+        </head>
+        <body>
+        <p class="green"> text </p>
+        </body>
+
+3. External CSS - using one or more external CSS files
+
+    ex> <link rel="stylesheet" href="external.css">
+```
 
 # Fonts
 ```
-   color
-   ex> color: blue;
+ * color
+    ex> color: blue;
 
-   font-size
-   ex> font-family: verdana;  
+  * font-size
+    ex> font-family: verdana;  
 
-   font-family
-   ex> font-size: 300%;
+  * font-family
+    ex> font-size: 300%;
 ```
 # Box
 ```
-   border:   defines visible element border line
-   ex> border: 1px solid black;
+  * border:   defines visible element border line
+    ex> border: 1px solid black;
 
-   padding:  defines space inside the border
-   ex> padding: 10px;
+  * padding:  defines space inside the border
+    ex> padding: 10px;
 
-   margin:   defines space outside the border
-   ex> margin: 30px;
+  * margin:   defines space outside the border
+    ex> margin: 30px;
 
 ```
 # Id & Class Attribute
