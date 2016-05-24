@@ -24,18 +24,18 @@
 
 # Fonts
 ```
- * color
+ *  Color
     ex> color: blue;
 
-  * font-size
+  * Font-size
     ex> font-family: verdana;  
 
-  * font-family
+  * Font-family
     ex> font-size: 300%;
 ```
 # Box
 
-  * Border:   defines visible element border line
+  * [[Border]]:   defines visible element border line
     ex> border: 1px solid black;
 
   * [[Padding]]:  defines space inside the border
