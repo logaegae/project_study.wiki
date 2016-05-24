@@ -4,9 +4,9 @@
 
 # Styling can be added to HTML elements in 3 ways:
 
-* [[Inline]]   - using a style attribute in HTML elements
-* [[Internal]] - using a `<style>` element in the HTML <head> section
-* [[External]] - using one or more external CSS files
+* [[Inline CSS]]   - using a style attribute in HTML elements
+* [[Internal CSS]] - using a `<style>` element in the HTML <head> section
+* [[External CSS]] - using one or more external CSS files
 
 # Fonts
 ```
