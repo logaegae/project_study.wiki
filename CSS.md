@@ -19,7 +19,7 @@
 
 3. External CSS - using one or more external CSS files
 
-    ex> <link rel="stylesheet" href="external.css">
+     ex> <link rel="stylesheet" href="external.css">
 ```
 
 # Fonts
