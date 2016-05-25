@@ -23,7 +23,7 @@
         rel="불러올 언어"
 ```
 
-[[External.css Example]]
+* [[External.css Example]]
 
 # Fonts
 ```
@@ -61,7 +61,7 @@
 * background-attachment
 * background-position
 ```
-[[Background Example]]
+* [[Background Example]]
 # Float
 
 * The float property specifies whether or not an element should float
