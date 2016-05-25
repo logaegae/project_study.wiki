@@ -1,4 +1,4 @@
-# Background list
+# List
 
     * background
     * background-image
