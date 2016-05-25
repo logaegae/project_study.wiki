@@ -4,6 +4,8 @@
 
 * `<a>`tag also can include `<img>` tag.
 
+* [[Anchor example]]
+
 # Color
 ```
 style>
@@ -24,9 +26,8 @@ framename  Opens the linked document in a named frame
 ```
 
 # Create a Bookmark
+
 ```
-<a href="#C4">Jump to Chapter 4</a>
- ~~~
-<h1 id="C4">Chapter 4</h1>
+ <a href="#C4">Jump to Chapter 4</a>
 ```
-* [[Anchor example]]
+
