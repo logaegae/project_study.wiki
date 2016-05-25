@@ -147,17 +147,18 @@ C
     <style type="text/css">
         div{border: 1px #F00 solid;}
         .top{height:80px; margin-bottom:10px;}
-        .left{width:200px; height:400px;float:left;}
-        .contents{height:400px; margin-left:210px;}
+        .left{width:200px; height:400px; float:left;}
+        .right{width:200px; height:400px;float:right;}
+        .contents{height:400px; margin-left:210px; margin-right:210px;}
         .footer{height:80px; margin-top:10px;}
     </style>
 </head>
 <body>
     <div class="top">top</div>
     <div class="left">left</div>
+    <div class="right">right</div>
     <div class="contents">contents</div>
     <div class="footer">footer</div>
-    
 </body>
 </html>
 ```
