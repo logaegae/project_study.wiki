@@ -51,11 +51,20 @@
   * [[Width & Height]]
 
 
-  * [[Background]]
- 
+# Background
+
+# Float
+
+* The float property specifies whether or not an element should float
+```
+cf) <clear> specifies on which sides of an element floating elements are not allowed to float
+    ex> clear : left;
+```
 # Id & Class Attribute
 
 *    Use id to address a single element. Use class to address groups of elements
 ```
 ex> <p id="p01">I am different</p> 
     <p class="error">I am different</p> 
+
+# Overflow
