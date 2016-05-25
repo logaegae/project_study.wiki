@@ -105,3 +105,59 @@
     </div>
 </body>
 </html>
+```
+
+# Layout Example 1
+```
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <style>
+        div{border: 1px #F00 solid; height: 80px;}
+        .left{width:100px; float:left;}
+        .right{width:100px;float:right;}
+        .center{margin:0 110px;}
+    </style>
+</head>
+<body>
+    <div class="left">
+L
+    </div>
+    <div class="right">
+R
+    </div>
+    <div class="center">
+C
+    </div>
+
+</body>
+</html>
+```
+
+# Layout Example 2
+
+```
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+    <style type="text/css">
+        div{border: 1px #F00 solid;}
+        .top{height:80px; margin-bottom:10px;}
+        .left{width:200px; height:400px;float:left;}
+        .contents{height:400px; margin-left:210px;}
+        .footer{height:80px; margin-top:10px;}
+    </style>
+</head>
+<body>
+    <div class="top">top</div>
+    <div class="left">left</div>
+    <div class="contents">contents</div>
+    <div class="footer">footer</div>
+    
+</body>
+</html>
+```
