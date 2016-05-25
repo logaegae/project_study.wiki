@@ -2,7 +2,7 @@
 
 * CSS stands for Cascading Style Sheets
 
-# Styling can be added to HTML elements in 3 ways:
+* Styling can be added to HTML elements in 3 ways:
 ```
 1. Inline CSS   - using a style attribute in HTML elements
 
