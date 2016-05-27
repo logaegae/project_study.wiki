@@ -97,7 +97,6 @@ element element   	div p	         Selects all <p> elements inside <div> elements
 element>element	        div > p	         Selects all <p> elements where the parent is a <div> element	
 element+element	        div + p	         Selects all <p> elements that are placed immediately after <div> elements	
 element1~element2	p ~ ul	         Selects every <ul> element that are preceded by a <p> element	
-
 element:first-child     li:first-child   select first li
 [attribute^=value]	a[href^="https"] Selects every <a> element whose href attribute value begins with "https"[attribute$=value]	a[href$=".pdf"]	 Selects every <a> element whose href attribute value ends with ".pdf"	[attribute*=value]	a[href*="111"]	 Selects every <a> element whose href attribute value contains the substring "111"
 ```
