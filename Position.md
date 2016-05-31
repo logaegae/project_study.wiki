@@ -3,8 +3,8 @@
 * The **position** property specifies the type of positioning method used for an element 
 
 ```
-* static 
-* relative
+* static    Static positioned elements are not affected by the top, bottom, left, and right properties.
+* relative  
 * fixed 
 * absolute
 ```
