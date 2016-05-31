@@ -31,9 +31,7 @@
 
 # [[Clear]]
 
-# Float
-
-* The float property specifies whether or not an element should float
+# [[Float]]
 
 * [[Float Example]]
 ```
