@@ -5,6 +5,8 @@
 
 # [[Clear]]
 
+# [[Display]]
+
 # [[Float]]
 
 # [[Fonts]]
