@@ -2,8 +2,6 @@
 
 # [[Attribute]]
 
-# [[CSS]]
-
 # [[Formatting]]
 
 # [[Image]]
