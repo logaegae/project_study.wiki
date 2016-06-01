@@ -6,7 +6,7 @@
 
 * [[HTML Editor]]
 
-* [[HTML Commands]]
+* [[HTML Tags]]
 
 ***
 
