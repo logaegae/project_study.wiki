@@ -58,7 +58,7 @@ Used together with the direction property to set or return whether the text shou
 direction: rtl;
 unicode-bidi: bidi-override;
 ```
-## Vertical-align       
+## [[Vertical-align]]     
 Sets the vertical alignment of an element
 ## White-space          
 Specifies how white-space inside an element is handled
