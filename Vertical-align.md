@@ -1,3 +1,5 @@
+# Vertical align
+
 baseline	Align the baseline of the element with the baseline of the parent element. This is default	Play it »
 length	Raises or lower an element by the specified length. Negative values are allowed	Play it »
 %	Raises or lower an element in a percent of the "line-height" property. Negative values are allowed	Play it »
