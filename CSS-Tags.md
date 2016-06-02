@@ -19,4 +19,4 @@
 
 # [[Selector]]
 
-# [[vertical-align]]
+# [[Vertical-align]]
