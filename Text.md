@@ -30,6 +30,9 @@ Specifies the horizontal alignment of text
 
 ## Text-decoration      
 Specifies the decoration added to text
+```
+text-decoration: none;
+```
 ## Text-indent          
 Specifies the indentation of the first line in a text-block
 ```
@@ -37,6 +40,9 @@ ex> text-indent: 50px;
 ```
 ## Text-shadow          
 Specifies the shadow effect added to text
+```
+text-shadow: 2px 2px #ff0000;
+```
 ## Text-transform       
 Controls the capitalization of text
 ```
@@ -48,6 +54,10 @@ text-transform: capitalize;
 ```
 ## Unicode-bidi         
 Used together with the direction property to set or return whether the text should be overridden to support multiple languages in the same document
+```
+direction: rtl;
+unicode-bidi: bidi-override;
+```
 ## Vertical-align       
 Sets the vertical alignment of an element
 ## White-space          
