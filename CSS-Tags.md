@@ -19,4 +19,6 @@
 
 # [[Selector]]
 
+# [[Text]]
+
 # [[Vertical-align]]
