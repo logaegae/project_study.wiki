@@ -73,3 +73,6 @@ inherit	      Inherits this property from its parent element
 ```
 ## Word-spacing         
 Increases or decreases the space between words in a text
+```
+word-spacing: 10px;
+```
