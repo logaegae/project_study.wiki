@@ -62,5 +62,14 @@ unicode-bidi: bidi-override;
 Sets the vertical alignment of an element
 ## White-space          
 Specifies how white-space inside an element is handled
+```
+normal        Sequences of whitespace will collapse into a single whitespace. Text will wrap when necessary(default)	
+nowrap        Sequences of whitespace will collapse into a single whitespace. Text will never wrap to the next line. The text continues on the same line until a <br> tag is encountered	
+pre           Whitespace is preserved by the browser. Text will only wrap on line breaks. Acts like the <pre> tag in HTML	
+pre-line      Sequences of whitespace will collapse into a single whitespace. Text will wrap when necessary, and on line breaks	
+pre-wrap      Whitespace is preserved by the browser. Text will wrap when necessary, and on line breaks	
+initial	      Sets this property to its default value
+inherit	      Inherits this property from its parent element
+```
 ## Word-spacing         
 Increases or decreases the space between words in a text
