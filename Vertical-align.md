@@ -1,5 +1,5 @@
 # Vertical align
-
+```
 * baseline	Align the baseline of the element with the baseline of the parent element. This is default	
 * length	Raises or lower an element by the specified length. Negative values are allowed
 * %	        Raises or lower an element in a percent of the "line-height" property. Negative values are allowed	
@@ -12,3 +12,4 @@
 * text-bottom	The bottom of the element is aligned with the bottom of the parent element's font	
 * initial	Sets this property to its default value. Read about initial	
 * inherit	Inherits this property from its parent element. Read about inherit
+```
