@@ -1,4 +1,4 @@
-## color               
+## Color
 Sets the color of text
 ## Direction            
 Specifies the text direction/writing direction
