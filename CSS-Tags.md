@@ -18,3 +18,5 @@
 # [[Position]]
 
 # [[Selector]]
+
+# [[vertical-align]]
