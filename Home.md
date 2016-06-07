@@ -26,6 +26,6 @@
 
 ##Cross Browsing
 
-* [[Hack]]
+* [[Heck]]
 
 * [[Conditional Comments]]
