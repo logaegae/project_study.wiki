@@ -19,6 +19,8 @@
 
 # [[Selector]]
 
+# [[Shadow]]
+
 # [[Text]]
 
 # [[Vertical-align]]
