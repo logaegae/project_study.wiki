@@ -12,6 +12,8 @@
 
 # [[list]]
 
+# [[Media]]
+
 # [[Paragraph]]
 
 # [[Style]]
@@ -19,3 +21,4 @@
 # [[Table]]
 
 # [[Quotations]]
+
