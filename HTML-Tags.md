@@ -4,7 +4,7 @@
 
 # [[Formatting]]
 
-# [[iframe]]
+# [[Iframe]]
 
 # [[Image]]
 
