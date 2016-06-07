@@ -6,14 +6,14 @@ ex>
 <link rel=”stylesheet” type=”text/css” href=”common.IE.css” />
 <![endif]–>
 ```
-# selection of version x - IE x
+# Selection of version x - IE x
 ```
 ex>
 <!—[if IE 8.0]>
 <meta http-equiv=”X-UA-Compatible” content=”IE=edge” />
 <![endif]–>
 ```
-# Exclution of version x - !IE x
+# Selection of version excluded version x - !IE x
 
 <!—[if !IE 8]>
 <script type=”text/javascript” src=”compatible.IE.js”></script>
