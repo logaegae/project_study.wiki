@@ -37,3 +37,5 @@
 ## LESS
 
 * [[LESS Syntax]]
+
+* [[Functions]]
