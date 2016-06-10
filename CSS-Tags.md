@@ -12,6 +12,8 @@
 
 # [[Fonts]]
 
+# [[Gradient]]
+
 # [[Id & Class Attribute]]
 
 # [[Overflow]]
