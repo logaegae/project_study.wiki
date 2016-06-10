@@ -39,3 +39,5 @@
 * [[LESS Syntax]]
 
 * [[Functions]]
+
+* [[Color Functions]]
