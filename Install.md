@@ -1,4 +1,4 @@
-# How to install grunt on Ubuntu 14.04
+# How to install grunt on Ubuntu
 
 
 Grunt is a Javascript task runner that can be used to compile Sass, Less or run many other plugins. 
