@@ -18,3 +18,9 @@ floor(2.6)    -> 2
 ex>
 percentage(250/1000)    -> 25%
 ```
+
+# Calculate
+```
+ex>
+calc(~' 100% + 30px ');
+```
