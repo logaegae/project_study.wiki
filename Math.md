@@ -1,7 +1,4 @@
 ```
-
-
-
 abs(x)      Returns the absolute value of x
 max(x,y,z,...,n)    Returns the number with the highest value
 min(x,y,z,...,n)    Returns the number with the lowest value
@@ -23,7 +20,6 @@ pow(x,y)    Returns the value of x to the power of y
 
 log(x)      Returns the natural logarithm (base E) of x
 sqrt(x)     Returns the square root of x
-
 
 
 ```
