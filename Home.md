@@ -53,3 +53,9 @@
 * [[About Java]]
 
 * [[Object]]
+
+## JQuery
+
+* [[About JQuery]]
+
+* [[Methods]]
