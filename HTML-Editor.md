@@ -2,7 +2,7 @@
 # 2000s
 
 
-Designer  : Dreamweaver/Namo web editor(WYSIWYG editor) (charged) - No need to memorize commands
+Designer  : Dreamweaver/Namo web editor(WYSIWYG editor) - No need to memorize commands
 
 Developer : Notepad++/Editplus
 
