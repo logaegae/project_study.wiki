@@ -52,10 +52,10 @@
 
 * [[About Java]]
 
-* [[Methods]]
+* [[Java Methods]]
 
 ## JQuery
 
 * [[About JQuery]]
 
-* [[Methods]]
+* [[JQuery Methods]]
