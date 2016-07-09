@@ -52,7 +52,7 @@
 
 * [[About Java]]
 
-* [[Object]]
+* [[Methods]]
 
 ## JQuery
 
