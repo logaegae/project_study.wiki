@@ -52,7 +52,7 @@
 
 * [[About Java Script]]
 
-* [[Java Methods]]
+* [[Java Script Methods]]
 
 ## JQuery
 
