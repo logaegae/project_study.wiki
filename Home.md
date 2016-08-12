@@ -52,10 +52,10 @@
 
 * [[About Java Script]]
 
-* [[Java Script Methods]]
+* [[Java Script Library]]
 
 ## JQuery
 
 * [[About JQuery]]
 
-* [[JQuery Methods]]
+* [[JQuery Library]]
