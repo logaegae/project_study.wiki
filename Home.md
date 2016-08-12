@@ -50,7 +50,7 @@
 
 ## Java Script
 
-* [[About Java]]
+* [[About Java Script]]
 
 * [[Java Methods]]
 
